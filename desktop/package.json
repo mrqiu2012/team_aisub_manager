@@ -1,0 +1,30 @@
+{
+  "name": "team-ai-inventory",
+  "productName": "智订阅",
+  "version": "0.2.33",
+  "private": true,
+  "main": "build/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.main.json && tsc -p tsconfig.ui.json && vite build",
+    "start": "npm run build && electron .",
+    "test": "npm run build && node --test tests/*.test.cjs",
+    "package:dir": "npm run build && node ../scripts/package-desktop.mjs"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0",
+    "lucide-react": "^1.87.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "electron": "45.6.1",
+    "playwright-core": "^1.65.2",
+    "prettier": "^3.10.2",
+    "typescript": "~5.9.3",
+    "vite": "^6.4.1"
+  }
+}

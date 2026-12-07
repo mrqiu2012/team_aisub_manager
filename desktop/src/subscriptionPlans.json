@@ -1,0 +1,53 @@
+{
+  "openai": [
+    {"name":"ChatGPT Free","price":"免费"},
+    {"name":"ChatGPT Go","price":"USD 8/月"},
+    {"name":"ChatGPT Plus","price":"USD 20/月"},
+    {"name":"ChatGPT Pro 100","price":"USD 100/月","allowance":"Pro 的基础用量档"},
+    {"name":"ChatGPT Pro 200","price":"USD 200/月","allowance":"用量高于 Pro 100"},
+    {"name":"ChatGPT Pro 500","price":"USD 500/月","allowance":"Pro 的最高用量档"},
+    {"name":"ChatGPT Business Standard","price":"USD 25/席/月，年付 USD 240/席","teamSeats":true},
+    {"name":"ChatGPT Business Premium","price":"USD 125/席/月，年付 USD 1,200/席","teamSeats":true},
+    {"name":"ChatGPT Enterprise","price":"合同报价","teamSeats":true},
+    {"name":"ChatGPT Edu","price":"合同报价","teamSeats":true},
+    {"name":"ChatGPT for Healthcare","price":"合同报价","teamSeats":true}
+  ],
+  "anthropic": [
+    {"name":"Claude Free","price":"免费"},
+    {"name":"Claude Pro","price":"USD 20/月，或 USD 200/年"},
+    {"name":"Claude Max 5×","price":"USD 100/月","allowance":"5 小时及每周用量均为 Pro 的 5 倍"},
+    {"name":"Claude Ultra 10×","price":"USD 200/月","allowance":"每周用量为 Pro 的 10 倍，验证通过的账号无 5 小时上限"},
+    {"name":"Claude Team Standard","price":"USD 25/席/月，年付 USD 240/席","teamSeats":true},
+    {"name":"Claude Team Premium","price":"USD 125/席/月，年付 USD 1,200/席","allowance":"Team Standard 的 5 倍用量","teamSeats":true},
+    {"name":"Claude Enterprise","price":"年付 USD 240/席，另按 API 用量收费","teamSeats":true},
+    {"name":"Claude Max 20×","price":"USD 200/月","allowance":"旧版每 5 小时用量为 Pro 的 20 倍，现已过渡至 Ultra","legacy":true}
+  ],
+  "google": [
+    {"name":"Google AI Plus"},
+    {"name":"Google AI Pro","price":"USD 19.99/月，或 USD 199.99/年"},
+    {"name":"Google AI Ultra 5×","price":"USD 100/月","allowance":"Gemini 用量为 Google AI Pro 的 5 倍"},
+    {"name":"Google AI Ultra 20×","price":"USD 200/月","allowance":"Gemini 用量为 Google AI Pro 的 20 倍"}
+  ],
+  "cursor": [
+    {"name":"The X Subscription Free","price":"免费"},
+    {"name":"The X Subscription Plus","price":"USD 8/月，或 USD 80/年"},
+    {"name":"The X Subscription Premium","price":"USD 30/月，或 USD 300/年","allowance":"Cursor 模型每周用量为 Plus 的 4 倍"},
+    {"name":"The X Subscription Super","price":"USD 100/月，或 USD 1,000/年","allowance":"Cursor 模型每周用量为 Plus 的 15 倍"},
+    {"name":"The X Subscription Ultra","price":"USD 200/月，或 USD 2,000/年","allowance":"Cursor 模型每周用量为 Plus 的 50 倍"},
+    {"name":"The X Subscription Teams Premium","price":"USD 30/席/月","teamSeats":true},
+    {"name":"The X Subscription Teams Super","price":"USD 100/席/月","teamSeats":true},
+    {"name":"The X Subscription Teams Ultra","price":"USD 200/席/月","teamSeats":true},
+    {"name":"The X Subscription Enterprise","price":"合同报价","teamSeats":true},
+    {"name":"Cursor Hobby","price":"免费","legacy":true},
+    {"name":"Cursor Start","price":"INR 649/月（印度）","legacy":true},
+    {"name":"Cursor Pro","price":"USD 20/月","legacy":true},
+    {"name":"Cursor Pro+","price":"USD 60/月","legacy":true},
+    {"name":"Cursor Ultra","price":"USD 200/月","legacy":true},
+    {"name":"Cursor Teams Standard","price":"USD 40/席/月","legacy":true,"teamSeats":true},
+    {"name":"Cursor Teams Premium","price":"USD 120/席/月","legacy":true,"teamSeats":true},
+    {"name":"SuperGrok","legacy":true},
+    {"name":"SuperGrok Plus","legacy":true},
+    {"name":"SuperGrok Heavy","legacy":true},
+    {"name":"X Premium+","legacy":true}
+  ]
+}

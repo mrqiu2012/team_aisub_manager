@@ -1,0 +1,11 @@
+.local/
+node_modules/
+desktop/dist/
+desktop/build/
+desktop/out/
+.DS_Store
+/dist/
+/测试记录/
+.env
+.env.*
+!.env.example

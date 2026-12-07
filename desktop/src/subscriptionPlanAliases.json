@@ -1,0 +1,81 @@
+{
+  "openai": {
+    "paid": {
+      "ChatGPT Go": ["go"],
+      "ChatGPT Plus": ["plus", "codex plus"],
+      "ChatGPT Pro": ["codex pro"],
+      "ChatGPT Pro 100": ["prolite", "pro lite", "pro standard", "chatgpt pro standard", "pro 100"],
+      "ChatGPT Pro 200": ["pro", "pro more", "pro extra", "chatgpt pro extra", "pro 200"],
+      "ChatGPT Pro 500": ["promax", "pro max", "chatgpt pro max", "pro 500"],
+      "ChatGPT Business": ["team", "chatgpt team", "business", "self serve business usage based"],
+      "ChatGPT Business Standard": ["business standard", "chatgptteamplan"],
+      "ChatGPT Business Premium": ["business premium", "self serve business prolite"],
+      "ChatGPT Enterprise": ["enterprise", "ent26", "enterprise cbp automation", "enterprise cbp usage based"],
+      "ChatGPT for Healthcare": ["hc"],
+      "ChatGPT Edu": ["edu", "education", "edu plus", "edu pro"]
+    },
+    "other": {
+      "ChatGPT Free": ["free", "free workspace"]
+    },
+    "tierPending": ["ChatGPT Pro", "ChatGPT Business"]
+  },
+  "anthropic": {
+    "paid": {
+      "Claude Pro": ["pro"],
+      "Claude Max": ["max"],
+      "Claude Max 5×": ["max 5x"],
+      "Claude Max 20×": ["max 20x"],
+      "Claude Ultra 10×": ["ultra", "claude ultra", "ultra 10x"],
+      "Claude Team": ["team"],
+      "Claude Team Standard": ["team standard"],
+      "Claude Team Premium": ["team premium"],
+      "Claude Enterprise": ["enterprise"]
+    },
+    "other": {
+      "Claude Free": ["free"]
+    },
+    "tierPending": ["Claude Max", "Claude Team"]
+  },
+  "google": {
+    "paid": {
+      "Google AI Plus": ["plus", "gemini plus"],
+      "Google AI Pro": ["pro", "gemini pro", "antigravity pro"],
+      "Google One AI Premium": [],
+      "Google AI Ultra": ["ultra", "gemini ultra", "antigravity ultra"],
+      "Google AI Ultra 5×": ["ultra 5x"],
+      "Google AI Ultra 20×": ["ultra 20x"]
+    },
+    "other": {
+      "Gemini 免费版": ["free", "gemini free"],
+      "Antigravity 基础额度": ["antigravity starter quota"],
+      "Google AI Pro 试用版": ["google ai pro trial"]
+    },
+    "tierPending": ["Google AI Ultra"]
+  },
+  "cursor": {
+    "paid": {
+      "Cursor Start": ["start"],
+      "Cursor Pro": ["pro"],
+      "Cursor Pro+": ["pro+", "pro plus", "cursor pro plus"],
+      "Cursor Teams Standard": ["team standard", "teams standard"],
+      "The X Subscription Plus": ["plus"],
+      "The X Subscription Premium": ["premium"],
+      "The X Subscription Super": ["super"],
+      "The X Subscription Ultra": ["ultra"],
+      "团队套餐": ["team", "teams", "cursor teams", "the x subscription teams", "business"],
+      "团队 Premium": ["team premium", "teams premium"],
+      "The X Subscription Teams Super": ["team super", "teams super"],
+      "The X Subscription Teams Ultra": ["team ultra", "teams ultra"],
+      "The X Subscription Enterprise": ["enterprise"],
+      "SuperGrok": ["super grok"],
+      "SuperGrok Plus": ["super grok plus"],
+      "SuperGrok Heavy": ["super grok heavy"],
+      "X Premium+": ["x premium plus"]
+    },
+    "other": {
+      "The X Subscription Free": ["free"],
+      "Cursor Hobby": ["hobby"]
+    },
+    "tierPending": ["团队套餐"]
+  }
+}

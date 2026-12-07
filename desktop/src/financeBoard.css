@@ -1,0 +1,116 @@
+.finance-report {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+.finance-filter {
+  display: grid;
+  gap: 12px;
+}
+.finance-filter-row,
+.finance-controls,
+.finance-custom,
+.finance-chart-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+.finance-filter-row,
+.finance-chart-header {
+  justify-content: space-between;
+}
+.finance-custom {
+  align-items: end;
+}
+.finance-controls .field,
+.finance-custom .field {
+  margin: 0;
+}
+.finance-controls .field {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.finance-controls .field > span {
+  white-space: nowrap;
+}
+.finance-controls .field > select {
+  width: auto;
+  min-width: 84px;
+  max-width: 100%;
+}
+.finance-filter-row .dimension {
+  flex-wrap: wrap;
+}
+.finance-summary .summarycard .symbol {
+  background: #faead4;
+  color: #905b20;
+}
+.finance-charts {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 14px;
+}
+.finance-charts > .panel {
+  min-width: 0;
+}
+.finance-chart-header {
+  margin-bottom: 12px;
+}
+.finance-chart-header h2 {
+  font-size: 17px;
+  margin: 0;
+}
+.finance-trend {
+  height: 250px;
+}
+.finance-ranking .rankscroll {
+  max-height: 260px;
+}
+.finance-ranking .dimension {
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+.finance-ranking .barcaption .finance-ranking-row {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 3px 0 18px;
+  border: 0;
+}
+.finance-ranking-row > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.finance-report .summarycard strong {
+  font-size: clamp(16px, 11cqw, 25px);
+}
+.finance-detail-head {
+  flex-wrap: wrap;
+}
+.finance-detail-filters {
+  margin-bottom: 12px;
+}
+.finance-rank-filter {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.finance-rank-total {
+  color: var(--muted);
+  font-size: 13px;
+}
+.finance-rank-total strong {
+  padding-left: 4px;
+  color: #181a16;
+}
+@media (max-width: 900px) {
+  .finance-charts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

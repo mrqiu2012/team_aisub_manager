@@ -1,0 +1,82 @@
+.employee-identity {
+  max-width: 525px;
+}
+.employee-password-field {
+  display: grid;
+  gap: 6px;
+}
+.employee-identity .entryactions {
+  flex-wrap: wrap;
+}
+.employee-device-list {
+  margin-top: 20px;
+}
+.employee-device-list table {
+  margin-top: 10px;
+}
+.employee-accounts-table {
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.employee-accounts-table table {
+  width: max-content;
+  min-width: 100%;
+}
+.employee-accounts-table :is(th, td) {
+  padding: 10px 12px;
+  white-space: nowrap;
+}
+.employee-report-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.product-login-instructions {
+  display: grid;
+  gap: 16px;
+  margin-block: 4px 20px;
+}
+.product-login-method {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+.product-login-method + .product-login-method {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.product-login-method h3 {
+  font-size: 14px;
+}
+.product-login-copy-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+.drawer .product-login-command {
+  font-size: 14px;
+  line-height: 1.5;
+  padding: 9px 12px;
+  background: var(--wash);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.product-login-copy {
+  min-width: 82px;
+  align-self: stretch;
+  padding: 7px 8px;
+  white-space: nowrap;
+}
+.entryactions.product-login-actions {
+  position: static;
+  flex-wrap: wrap;
+  padding-block-end: 0;
+}
+.reportquotas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  color: var(--muted);
+}

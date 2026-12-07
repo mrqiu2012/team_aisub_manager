@@ -1,0 +1,152 @@
+main:has(> .tokenusage) {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 14px;
+  scrollbar-width: none;
+}
+main:has(> .tokenusage) > header {
+  margin-block: 12px;
+}
+main:has(> .tokenusage) > :not(.tokenusage) {
+  flex-shrink: 0;
+}
+.tokenusage {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.tokenusage > [role="tabpanel"]:not([hidden]) {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+}
+.usagefilters {
+  display: grid;
+  gap: 8px;
+  padding-block: 14px;
+}
+.usagefiltertop,
+.usagepanelheading,
+.usagecontrols,
+.usagecustom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.usagefiltertop,
+.usagepanelheading {
+  justify-content: space-between;
+}
+.usagecustom {
+  align-items: end;
+}
+.usagefilterchoices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+  align-items: end;
+  gap: 8px;
+}
+.tokenusage .field {
+  min-width: 0;
+  margin: 0;
+}
+.tokenusage .field > span {
+  font-size: 12px;
+}
+.tokenusage .field select {
+  max-width: 100%;
+  padding-block: 7px;
+}
+.usagecontrols .field {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.usagecontrols .field > span {
+  white-space: nowrap;
+}
+.usagecontrols .field select {
+  min-width: 105px;
+}
+.usagecharts {
+  flex: 1 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 14px;
+}
+.usagecharts > .panel,
+.usagedetails {
+  min-width: 0;
+}
+.usagepanelheading {
+  margin-bottom: 12px;
+}
+.usagepanelheading h2 {
+  font-size: 17px;
+  margin: 0;
+}
+.usagepanelheading h2 small {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+  margin-left: 6px;
+}
+.usageplot, .usageranking {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.usagetrendchart {
+  flex: 1 0 150px;
+  min-height: 150px;
+}
+.tokenusage .summarycards {
+  margin-bottom: 10px;
+}
+.usagedetails .scroll::-webkit-scrollbar:vertical {
+  width: 0;
+}
+.usagelegend {
+  display: block;
+  padding-left: 5px;
+}
+.usageranking .dimension {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.usageranking .dimension button {
+  flex: 1 0 auto;
+  padding-inline: 4px;
+  white-space: nowrap;
+}
+.usageranking .rankscroll {
+  flex: 1 1 0;
+  min-height: 76px;
+  max-height: none;
+  scrollbar-width: none;
+}
+.usageranking .barcaption .textlink {
+  text-align: left;
+  padding-inline: 0;
+}
+.usagedetails table {
+  min-width: 760px;
+}
+.usagetokencell {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .usagecharts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .usageranking .rankscroll {
+    flex: none;
+    max-height: 220px;
+  }
+}
